@@ -1,0 +1,18 @@
+# Day 3 – Chatbot with Conversation Memory
+
+## Overview
+A conversational AI chatbot that answers customer questions and remembers previous conversations.
+
+## Technologies
+- Python
+- LangChain
+- Groq LLM
+
+## Features
+- Answers customer questions.
+- Maintains conversation history.
+- Provides menu and price information.
+- Supports continuous chatting.
+
+## Outcome
+Developed a chatbot with conversation memory.
