@@ -1,0 +1,25 @@
+# Day 5 – Retrieval-Augmented Generation (RAG)
+
+## Overview
+A RAG-based chatbot that retrieves relevant information from a knowledge base and generates answers using an LLM.
+
+## Technologies
+- Python
+- LangChain
+- Groq LLM
+- Hugging Face Embeddings
+- ChromaDB
+- Sentence Transformers
+
+## Features
+- Creates a knowledge base.
+- Converts documents into embeddings.
+- Retrieves relevant information.
+- Generates context-based answers.
+- Answers frequently asked questions.
+
+## Current Status
+ChromaDB integration is pending due to a dependency compatibility issue.
+
+## Outcome
+Learned the basic implementation of a RAG-based chatbot.
