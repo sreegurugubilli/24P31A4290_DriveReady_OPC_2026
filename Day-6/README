@@ -1,0 +1,24 @@
+# Day 6 – Restaurant AI Agent using LangGraph
+
+## Overview
+
+Developed a Smart Restaurant AI Agent using LangGraph to handle different types of customer questions.
+
+## Technologies
+
+- Python
+- LangGraph
+- Google Colab
+
+## Features
+
+- Displays restaurant menu and prices.
+- Handles customer order requests.
+- Answers restaurant FAQs.
+- Responds to general questions.
+- Routes questions using conditional edges.
+- Supports continuous chatbot interaction.
+
+## Outcome
+
+Successfully developed a basic restaurant AI Agent using LangGraph conditional routing.
