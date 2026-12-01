@@ -1,0 +1,55 @@
+# Owner Approval
+
+## Description
+A simple AI-powered Restaurant Agent that helps customers place food orders and uses an owner approval workflow before confirming orders.
+
+## Features
+- Customer order collection
+- Sales & Support agent
+- Owner approval process
+- Operations agent
+- Order acceptance and rejection
+
+## Technologies Used
+- Python
+- LangChain
+- LangGraph
+- Pydantic
+- Groq API
+
+## Workflow
+1. Customer provides an order.
+2. Sales & Support prepares the order.
+3. Owner reviews and approves or rejects it.
+4. Operations handles approved orders.
+5. Rejected orders are not saved.
+
+## Project Structure
+```text
+Restaurant-Agent/
+├── app.py
+├── graph.py
+├── tools.py
+├── roles.txt
+├── requirements.txt
+├── .gitignore
+├── README.md
+├── data/
+└── tests/
+```
+
+## Installation
+```bash
+pip install -r requirements.txt
+```
+
+## Run
+```bash
+python app.py
+```
+
+## Security
+The `.env` file contains the Groq API key. It must never be uploaded to GitHub.
+
+## Project Status
+Day 7 – Restaurant Agent setup and owner approval workflow.
